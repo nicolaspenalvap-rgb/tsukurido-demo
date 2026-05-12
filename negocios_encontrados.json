@@ -1,0 +1,162 @@
+[
+  {
+    "name": "El Dojo Madrid, Escuela de artes marciales",
+    "address": "calle Pechuan, 12, Cl. de Suero de Quiñones, 13, Chamartín, 28002 Madrid, España",
+    "phone": "697 39 28 66",
+    "website": "http://www.eldojo.es/",
+    "email": "info@eldojo.es",
+    "rating": 4.9
+  },
+  {
+    "name": "Dojo Zentrum. Escuela de Artes Marciales y Salud",
+    "address": "C. del Padre Rubio, 24, Tetuán, 28029 Madrid, España",
+    "phone": "911 15 15 69",
+    "website": "http://www.dojozentrum.com/",
+    "email": "info@dojozentrum.com",
+    "rating": 4.8
+  },
+  {
+    "name": "Escuela de Judo Jushirokan",
+    "address": "C. de Sierra Gádor, 15, B, Villa de Vallecas, 28031 Madrid, España",
+    "phone": "637 86 43 15",
+    "website": "http://www.jushirokan.com/",
+    "email": "jushirokanjudo@gmail.com",
+    "rating": 5
+  },
+  {
+    "name": "Zanshin Madrid",
+    "address": "C. del Laurel, 7, Arganzuela, 28005 Madrid, España",
+    "phone": null,
+    "website": "http://zanshin-madrid.com/",
+    "email": null,
+    "rating": 4.9
+  },
+  {
+    "name": "Clases de Artes Marciales en Madrid",
+    "address": "Calle del General Díaz Porlier, 36, Salamanca, 28001 Madrid, España",
+    "phone": "605 30 48 69",
+    "website": "https://artesmarciales.madrid/",
+    "email": "hola@artesmarciales.madrid",
+    "rating": 5
+  },
+  {
+    "name": "Tsukurido",
+    "address": "C. Hermandad de Donantes de Sangre, 43, Villaverde, 28041 Madrid, España",
+    "phone": "609 48 37 47",
+    "website": "http://www.tsukurido.es/",
+    "email": null,
+    "rating": 4.8
+  },
+  {
+    "name": "Budokan",
+    "address": "C. de García Llamas, 4, Puente de Vallecas, 28053 Madrid, España",
+    "phone": "914 78 49 34",
+    "website": "http://www.budokanclub.com/",
+    "email": "info@budokanclub.com",
+    "rating": 4.7
+  },
+  {
+    "name": "KEN KYU KAI",
+    "address": "C. de Max Aub, 11, Chamberí, 28003 Madrid, España",
+    "phone": "915 34 95 71",
+    "website": "http://www.gimnasiokenkyukai.com/",
+    "email": "info@gimnasiokenkyukai.com",
+    "rating": 4.9
+  },
+  {
+    "name": "Canto Martial Arts",
+    "address": "C. Adolfo Bioy Casares, 3, Local 1, Villa de Vallecas, 28051 Madrid, España",
+    "phone": "617 95 78 34",
+    "website": "https://www.cantomartialarts.com/",
+    "email": "canto@cantomartialarts.com",
+    "rating": 5
+  },
+  {
+    "name": "Bushidokwai",
+    "address": "C/ de Donoso Cortés, 53, Chamberí, 28015 Madrid, España",
+    "phone": "915 44 21 11",
+    "website": "http://bushidokwai.com/",
+    "email": "infobushidokwai@gmail.com",
+    "rating": 4.9
+  },
+  {
+    "name": "Clases de artes marciales en alameda de osuna bujinkan shoorai dojo",
+    "address": "P.º de la Alameda de Osuna, 60, Barajas, 28042 Madrid, España",
+    "phone": "661 26 06 90",
+    "website": null,
+    "email": null,
+    "rating": null
+  },
+  {
+    "name": "IAM, INSTITUTO DE ARTES MARCIALES",
+    "address": "C. de Pradales, 39, Latina, 28047 Madrid, España",
+    "phone": "687 06 78 45",
+    "website": "http://www.institutodeartesmarciales.com/",
+    "email": "info@institutodeartesmarciales.com",
+    "rating": 4.9
+  },
+  {
+    "name": "Dojo Akeru - Escuela de artes marciales, defensa personal, karate y pilates",
+    "address": "C. de Félix López, 13, Carabanchel, 28025 Madrid, España",
+    "phone": "610 12 91 13",
+    "website": "http://dojoakeru.com/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Escuela Karate Dojo Ryu Kyu",
+    "address": "Av. de Menéndez Pelayo, 85, Semisótano 1º bis, Retiro, 28007 Madrid, España",
+    "phone": "670 97 49 29",
+    "website": "https://ryukyukarate.com/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Club Deportivo Tsunami",
+    "address": "C. Francisco Salas, 22, bajo, Tetuán, 28039 Madrid, España",
+    "phone": "649 41 77 68",
+    "website": "http://www.clubtsunami.es/website/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Takeshi Dojo",
+    "address": "Calle de Antonio López, 138, Usera, 28026 Madrid, España",
+    "phone": "648 27 31 29",
+    "website": "https://www.facebook.com/TAKESHIdojo2016/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Gimnasio Tamura",
+    "address": "C/ de Ramón Calabuig, 50, Puente de Vallecas, 28053 Madrid, España",
+    "phone": "696 02 63 13",
+    "website": "http://www.clubdeportivotamura.es/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Escuela de Judo Kitaro",
+    "address": "C. de la Arquitectura, 11, Arganzuela, 28005 Madrid, España",
+    "phone": "649 03 68 05",
+    "website": "http://www.judokitaro.es/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Kyusho Dim Mak D.K.I.",
+    "address": "C. de Paraguay, Nº 9, C.P:, 28918 Leganés, Madrid, España",
+    "phone": "676 07 31 45",
+    "website": "http://kyushodki.com/",
+    "email": null,
+    "rating": 5
+  },
+  {
+    "name": "Kenwakai Kendo Club",
+    "address": "C. del Pilar de Zaragoza, 93, Salamanca, 28028 Madrid, España",
+    "phone": "915 47 17 62",
+    "website": "http://kenwakai.org/",
+    "email": "clasegratis@kenwakai.org",
+    "rating": 4.7
+  }
+]
